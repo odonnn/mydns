@@ -8,8 +8,8 @@ dns:
     - 0.0.0.0
   port: 5353
   upstream_dns:
-    - https://cloudflare-dns.com
-    - https://dns.google
+    - https://cloudflare-dns.com/dns-query
+    - https://dns.google/dns-query
   bootstrap_dns:
     - 1.1.1.1
     - 8.8.8.8
