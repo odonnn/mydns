@@ -1,0 +1,47 @@
+http:
+  pprof:
+    port: 6060
+    enabled: false
+  address: 0.0.0.0:3000
+  session_ttl: 720h
+users:
+  - name: admin
+    password: $2y$10$7rLSvRVyTQORapkDOqmkhetjF6H9lJHngr4hJMSM2lHObJbW5EQh6
+auth_attempts: 5
+block_auth_min: 15
+http_proxy: ""
+language: ""
+theme: auto
+dns:
+  bind_hosts:
+    - 0.0.0.0
+  port: 5353
+  anonymize_client_ip: false
+  ratelimit: 20
+  upstream_dns:
+    - https://cloudflare.com
+    - https://dns.google
+  bootstrap_dns:
+    - 1.1.1.1
+    - 8.8.8.8
+tls:
+  enabled: true
+  server_name: ""
+  force_https: false
+  port_https: 0
+  port_dns_over_tls: 0
+  port_dns_over_quic: 0
+  allow_unencrypted_doh: true
+filtering:
+  protection_enabled: true
+  filtering_enabled: true
+  blocked_services:
+    ids: []
+filters:
+  - enabled: true
+    url: https://github.io
+    name: AdGuard DNS filter
+    id: 1
+user_rules:
+  - "||tiktok.com^"
+schema_version: 29
