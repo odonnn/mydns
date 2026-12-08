@@ -1,47 +1,134 @@
 http:
-  pprof:
-    port: 6060
-    enabled: false
   address: 0.0.0.0:3000
-  session_ttl: 720h
 users:
   - name: admin
     password: $2y$10$7rLSvRVyTQORapkDOqmkhetjF6H9lJHngr4hJMSM2lHObJbW5EQh6
-auth_attempts: 5
-block_auth_min: 15
-http_proxy: ""
-language: ""
-theme: auto
 dns:
   bind_hosts:
     - 0.0.0.0
   port: 5353
-  anonymize_client_ip: false
-  ratelimit: 20
   upstream_dns:
-    - https://cloudflare.com
+    - https://cloudflare-dns.com
     - https://dns.google
   bootstrap_dns:
     - 1.1.1.1
     - 8.8.8.8
 tls:
   enabled: true
-  server_name: ""
-  force_https: false
-  port_https: 0
-  port_dns_over_tls: 0
-  port_dns_over_quic: 0
   allow_unencrypted_doh: true
 filtering:
   protection_enabled: true
   filtering_enabled: true
-  blocked_services:
-    ids: []
-filters:
-  - enabled: true
-    url: https://github.io
-    name: AdGuard DNS filter
-    id: 1
 user_rules:
-  - "||tiktok.com^"
+  - "@@||maddoxcloud.com^"
+  - "@@||cloudmoonapp.com^"
+  - "@@||xbox.com^"
+  - "@@||google.com^"
+  - "@@||blox.party^"
+  - "@@||nitro.car^"
+  - "@@||arcadegamehub.app^"
+  - "@@||now.gg^"
+  - "@@||nvidia.com^"
+  - "@@||geforcenow.com^"
+  - "@@||netboom.com^"
+  - "@@||roblox.com^"
+  - "@@||poki.com^"
+  - "@@||coolmathgames.com^"
+  - "@@||crazygames.com^"
+  - "@@||addictinggames.com^"
+  - "@@||miniclip.com^"
+  - "@@||kongregate.com^"
+  - "@@||armorgames.com^"
+  - "@@||newgrounds.com^"
+  - "@@||y8.com^"
+  - "@@||friv.com^"
+  - "@@||agar.io^"
+  - "@@||slither.io^"
+  - "@@||krunker.io^"
+  - "@@||shellshock.io^"
+  - "@@||1v1.lol^"
+  - "@@||minecraft.net^"
+  - "@@||classic.minecraft.net^"
+  - "@@||fortnite.com^"
+  - "@@||steampowered.com^"
+  - "@@||epicgames.com^"
+  - "@@||itch.io^"
+  - "@@||hoodamath.com^"
+  - "@@||papasgames.com^"
+  - "@@||unblockedgames66.com^"
+  - "@@||tiktok.com^"
+  - "@@||instagram.com^"
+  - "@@||snapchat.com^"
+  - "@@||discord.com^"
+  - "@@||x.com^"
+  - "@@||twitter.com^"
+  - "@@||facebook.com^"
+  - "@@||reddit.com^"
+  - "@@||pinterest.com^"
+  - "@@||tumblr.com^"
+  - "@@||threads.net^"
+  - "@@||bsky.app^"
+  - "@@||whatsapp.com^"
+  - "@@||telegram.org^"
+  - "@@||messenger.com^"
+  - "@@||bereal.com^"
+  - "@@||ometv.chat^"
+  - "@@||yikyak.com^"
+  - "@@||whisper.sh^"
+  - "@@||4chan.org^"
+  - "@@||netflix.com^"
+  - "@@||hulu.com^"
+  - "@@||disneyplus.com^"
+  - "@@||max.com^"
+  - "@@||primevideo.com^"
+  - "@@||twitch.tv^"
+  - "@@||kick.com^"
+  - "@@||youtube.com^"
+  - "@@||dailymotion.com^"
+  - "@@||vimeo.com^"
+  - "@@||crunchyroll.com^"
+  - "@@||spotify.com^"
+  - "@@||soundcloud.com^"
+  - "@@||pandora.com^"
+  - "@@||tubitv.com^"
+  - "@@||chatgpt.com^"
+  - "@@||claude.ai^"
+  - "@@||character.ai^"
+  - "@@||perplexity.ai^"
+  - "@@||midjourney.com^"
+  - "@@||quillbot.com^"
+  - "@@||grammarly.com^"
+  - "@@||chegg.com^"
+  - "@@||coursehero.com^"
+  - "@@||brainly.com^"
+  - "@@||quizlet.com^"
+  - "@@||photomath.com^"
+  - "@@||mathway.com^"
+  - "@@||symbolab.com^"
+  - "@@||bartleby.com^"
+  - "@@||nordvpn.com^"
+  - "@@||expressvpn.com^"
+  - "@@||protonvpn.com^"
+  - "@@||surfshark.com^"
+  - "@@||windscribe.com^"
+  - "@@||psiphon.ca^"
+  - "@@||torproject.org^"
+  - "@@||hide.me^"
+  - "@@||kproxy.com^"
+  - "@@||croxyproxy.com^"
+  - "@@||proxysite.com^"
+  - "@@||hidester.com^"
+  - "@@||ultrasurf.us^"
+  - "@@||hola.org^"
+  - "@@||tunnelbear.com^"
+  - "@@||amazon.com^"
+  - "@@||ebay.com^"
+  - "@@||shein.com^"
+  - "@@||temu.com^"
+  - "@@||aliexpress.com^"
+  - "@@||stockx.com^"
+  - "@@||tinder.com^"
+  - "@@||bumble.com^"
+  - "@@||wattpad.com^"
+  - "@@||archiveofourown.org^"
 schema_version: 29
