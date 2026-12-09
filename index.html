@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MaddoxHub</title>
+  <style>
+    body {
+      background-color: #0f172a;
+      color: white;
+      font-family: system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .search-box {
+      width: 90%;
+      max-width: 600px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 15px 20px;
+      border-radius: 30px;
+      border: none;
+      font-size: 16px;
+      outline: none;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 15px;
+      width: 90%;
+      max-width: 800px;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .card:hover {
+      background: #334155;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="search-box">
+    <h1>MaddoxHub</h1>
+    <form action="https://google.com" method="GET" target="_blank">
+      <input type="text" name="q" placeholder="Buscar en Google..." required>
+    </form>
+  </div>
+
+  <div class="grid">
+    <a href="https://maddoxcloud.com" target="_blank" class="card">MaddoxCloud</a>
+    <a href="https://cloudmoonapp.com" target="_blank" class="card">CloudMoon</a>
+    <a href="https://now.gg" target="_blank" class="card">now.gg</a>
+    <a href="https://xbox.com" target="_blank" class="card">Xbox Cloud</a>
+    <a href="https://geforcenow.com" target="_blank" class="card">GeForce NOW</a>
+    <a href="https://discord.com" target="_blank" class="card">Discord</a>
+  </div>
+
+</body>
+</html>
